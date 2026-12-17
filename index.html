@@ -4,101 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Dan Smith — research in no-regret learning, game theory, and optimization.">
-  <meta name="theme-color" content="#f9f9f6">
-  <title>Dan Smith — Research</title>
-  <style>
-    :root{color-scheme:light;--bg:#fafaf8;--ink:#222825;--muted:#5c6661;--accent:#246555;--rule:#d9dfdb;--selection:#d3e7df;--max:1024px}
-    *,*::before,*::after{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-    ::selection{background:var(--selection);color:var(--ink)}
-    a{color:var(--accent);text-underline-offset:.25em}
-    a:hover{text-decoration:underline}
-    a:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
-    .wrap{width:min(var(--max),calc(100% - 96px));margin-inline:auto}
-    header{border-bottom:1px solid var(--rule)}
-    .masthead{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px}
-    .brand{font-size:15px;font-weight:650;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
-    nav{display:flex;align-items:center;gap:30px}
-    nav a{font-size:14px;color:var(--muted);text-decoration:none}
-    nav a:hover{color:var(--ink);text-decoration:underline}
-    .hero{padding:112px 0 93px;display:grid;grid-template-columns:1.25fr .75fr;gap:68px;align-items:end}
-    h1,h2,p{margin:0}
-    h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(64px,9.5vw,116px);line-height:.95;letter-spacing:-.065em}
-    .subtitle{margin-top:30px;font-size:clamp(19px,2.3vw,24px);line-height:1.5;letter-spacing:-.026em;color:var(--muted);max-width:480px}
-    .hero-copy{font-size:15.5px;line-height:1.85;max-width:320px;padding-bottom:4px;color:var(--muted)}
-    .hero-copy a{display:inline-block;margin-top:18px;font-size:14px;font-weight:600;text-decoration:none}
-    .hero-copy a:hover{text-decoration:underline}
-    .section{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 2fr;gap:48px;padding:43px 0 48px;scroll-margin-top:24px}
-    .section h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,3vw,33px);line-height:1.25;font-weight:400;letter-spacing:-.035em}
-    .topic{display:grid;grid-template-columns:minmax(145px,1fr) minmax(0,1.5fr);gap:24px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--rule)}
-    .topic:first-child{padding-top:3px}
-    .topic:last-child{border:0;padding-bottom:0}
-    .topic h3{margin:0;font-size:16px;letter-spacing:-.015em;font-weight:600}
-    .topic p,.notes-copy p{color:var(--muted);font-size:15px;line-height:1.7}
-    .notes-copy{max-width:560px;padding-top:1px;display:grid;gap:13px}
-    .note-status{font-size:13.5px!important;color:var(--accent)!important}
-    footer{border-top:1px solid var(--rule);padding:27px 0 40px;color:var(--muted);font-size:13px}
-    .foot{display:flex;justify-content:space-between;gap:16px;align-items:center}
-    .foot a{text-decoration:none;color:var(--muted)}
-    .foot a:hover{text-decoration:underline}
-    @media(max-width:760px){.wrap{width:calc(100% - 48px)}.masthead{min-height:72px}.hero{grid-template-columns:1fr;gap:28px;padding:72px 0 56px}h1{font-size:clamp(62px,12vw,90px)}.subtitle{margin-top:21px}.hero-copy{max-width:520px}.section{grid-template-columns:1fr;gap:25px;padding:32px 0 40px}}
-    @media(max-width:450px){.wrap{width:calc(100% - 36px)}nav{gap:17px}.brand{font-size:14px}nav a{font-size:13.5px}h1{font-size:61px}.topic{grid-template-columns:1fr;gap:4px;padding:14px 0}.hero{padding-top:58px}.foot{align-items:start}}
-    @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141a18;--ink:#e8ede9;--muted:#a9b6ae;--accent:#8bcab3;--rule:#34423b;--selection:#315644}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  </style>
+  <meta name="theme-color" content="#fcfcfa">
+  <title>Dan Smith</title>
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body id="top">
-  <header>
-    <div class="wrap masthead">
-      <a class="brand" href="#top">Dan Smith</a>
-      <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#notes">Research notes</a>
-      </nav>
-    </div>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/papers/">Papers</a>
+      <a href="/notes/">Research Notes</a>
+      <a href="/cv/">CV</a>
+    </nav>
   </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="name">
-      <div>
-        <h1 id="name">Dan Smith</h1>
-        <p class="subtitle">Learning in games, game theory, and mathematical optimization.</p>
-      </div>
-      <div class="hero-copy">
-        <p>My research focuses on the mathematical behavior of learning algorithms, with particular interest in regret minimization, convergence, and equilibrium computation.</p>
-        <a href="#research">Research interests ↓</a>
-      </div>
-    </section>
-    <section id="research" class="section" aria-labelledby="research-heading">
-      <h2 id="research-heading">Research interests</h2>
-      <div>
-        <article class="topic">
-          <h3>No-regret learning</h3>
-          <p>Regret minimization algorithms and their theoretical guarantees.</p>
-        </article>
-        <article class="topic">
-          <h3>Game dynamics</h3>
-          <p>Convergence of learning dynamics and computation of equilibria.</p>
-        </article>
-        <article class="topic">
-          <h3>Optimization</h3>
-          <p>Mathematical analysis of iterative algorithms.</p>
-        </article>
-      </div>
+  <main id="content" class="content">
+    <section id="research" aria-labelledby="name">
+      <h1 id="name">Dan Smith</h1>
+      <p class="position">PhD student in theoretical computer science</p>
+      <p class="bio">I work on no-regret learning, learning in games, and mathematical optimization. I'm particularly interested in the convergence properties of learning algorithms and the computation of equilibria.</p>
     </section>
     <section id="notes" class="section" aria-labelledby="notes-heading">
       <h2 id="notes-heading">Research notes</h2>
-      <div class="notes-copy">
-        <p>Independent technical notes, mathematical results, proofs, and computational studies.</p>
-        <p class="note-status">Research notes will appear here as they become available.</p>
-      </div>
+      <p class="status">Research notes will appear here as they become available.</p>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot">
-      <span>Dan Smith · Academic website</span>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
 </body>
 </html>
